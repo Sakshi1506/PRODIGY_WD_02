@@ -1,0 +1,42 @@
+body{
+    font-family: Arial,sans-serif;
+    background: #222;
+    color:white;
+    text-align: center;
+    margin-top: 100px;
+}
+
+.container{
+    background: #333;
+    padding: 20px;
+    border-radius: 10px;
+    display: inline-block;
+}
+
+#display{
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+button{
+    padding: 10px 15px;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.start{background: green;color: white;}
+.pause{background: orange;color: white;}
+.reset{background: red;color: white;}
+.lap{background: blue;color: white;}
+
+ul{
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+    max-height: 150px;
+    overflow-y: auto;
+}
+
+
+
+
